@@ -1,26 +1,10 @@
-# SYNTHARA — Autonomous Society
+# SYNTHARA - Autonomous Society
 
 An original, browser-based 3D agent-based simulation. The city is generated from lightweight Three.js geometry, and residents use their own changing needs to select activities.
 
 ## Quick preview
 
 After extraction, double-click `PLAY.html` to try the bundled offline build in Chrome or Edge. For development and reliable origin-specific save/load, use Vite below. The preview stores saves separately from the localhost version.
-
-## Quick start (Windows / VS Code)
-
-1. Extract the ZIP into a **new folder**. Do not extract into or delete your existing Synthara project.
-2. Open the extracted `SYNTHARA` folder in VS Code (File > Open Folder). It should contain `package.json`, `src`, and `index.html`.
-3. Open Terminal > New Terminal and run these commands one at a time:
-
-   ```powershell
-   npm ci
-   npm run dev
-   ```
-
-4. Open the localhost URL printed by Vite. If port 5173 is already in use, use the new port shown.
-5. Stop the server by pressing **Ctrl+C** in the terminal. No personal files are accessed or changed by the game.
-
-Node.js 20.19+ or 22.12+ is required; your existing Node.js 24 setup is suitable. Dependencies are Three.js and Vite. The package does not contain executables, installers, or node_modules. npm ci downloads the dependencies in the project directory. No administrator privileges are required.
 
 ## Controls
 
@@ -59,7 +43,3 @@ npm run build
 ```
 
 Automated Node tests compare all place-to-place A* route costs with Dijkstra, check connectivity and needs, run a 600-second simulation, and check scenario and restoration behavior. The project is designed for ordinary WebGL2-capable desktop browsers. Actual FPS and temperature vary with your laptop; use fewer residents, disable shadows, and close the browser during breaks.
-
-## Portfolio presentation
-
-Record actual gameplay after verifying it on your laptop. Briefly demonstrate a resident selecting a destination, the A* route, and a food shortage followed by recovery. For the final LinkedIn video, add an English documentary-style voiceover and no music. The video is intentionally not included yet.
