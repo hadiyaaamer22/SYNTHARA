@@ -2,10 +2,6 @@
 
 An original, browser-based 3D agent-based simulation. The city is generated from lightweight Three.js geometry, and residents use their own changing needs to select activities.
 
-## Quick preview
-
-After extraction, double-click `PLAY.html` to try the bundled offline build in Chrome or Edge. For development and reliable origin-specific save/load, use Vite below. The preview stores saves separately from the localhost version.
-
 ## Controls
 
 - Drag to orbit; scroll to zoom.
